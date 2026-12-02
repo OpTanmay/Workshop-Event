@@ -1,0 +1,21 @@
+# Local credentials and environment overrides
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Installed dependencies and generated output
+**/node_modules/
+**/venv/
+**/__pycache__/
+**/*.py[cod]
+**/dist/
+**/build/
+
+# Local editor and operating system files
+.vscode/
+Microsoft/
+Thumbs.db
+Desktop.ini
